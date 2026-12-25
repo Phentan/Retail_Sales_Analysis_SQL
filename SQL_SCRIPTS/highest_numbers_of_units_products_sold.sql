@@ -1,0 +1,6 @@
+"product_name","total_units_sold"
+"Sugar 2kg","233"
+"Milk 1L","232"
+"Bottled Water 1L","211"
+"Dishwashing Liquid 500ml","209"
+"Power Bank 10000mAh","196"
